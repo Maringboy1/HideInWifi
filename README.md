@@ -26,5 +26,6 @@ GhostDrive is a powerful Python-based CLI tool designed to make your Kali Linux 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd GhostDrive
+   git clone https://github.com/Maringboy1/HideInWifi.git
+   cd HideInWifi
+   sudo python3 HideInWifi.py
